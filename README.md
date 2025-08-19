@@ -1,3 +1,5 @@
+<img width="1015" height="777" alt="Снимок экрана 2025-08-19 в 16 09 36" src="https://github.com/user-attachments/assets/2f448850-9948-44c6-87b2-165aa5d0c00d" />
+
 | Supported Targets | ESP32 | ESP32-C2 | ESP32-C3 | ESP32-C5 | ESP32-C6 | ESP32-C61 | ESP32-H2 | ESP32-P4 | ESP32-S2 | ESP32-S3 |
 | ----------------- | ----- | -------- | -------- | -------- | -------- | --------- | -------- | -------- | -------- | -------- |
 
