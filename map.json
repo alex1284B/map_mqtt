@@ -1,0 +1,155 @@
+{
+  "dev": {
+    "ids": "map0xdead001",
+    "mf": "MicroArt",
+    "mdl": "MAPInvertor",
+    "name": "MAPInv",
+    "sw": "1.0"
+  },
+  "o": {
+    "name": "ESP32 MAP MQTT Integration",
+    "sw": "1.0",
+    "url": "https://github.com/yourname/esp32-map-mqtt"
+  },
+  "cmps": {
+    "battery_voltage": {
+      "p": "sensor",
+      "device_class": "voltage",
+      "unit_of_measurement": "V",
+      "unique_id": "map0xdead001battery_voltage",
+      "state_topic": "microart/map0xdead001battery_voltage/state",
+      "name": "Battery Voltage"
+    },
+    "battery_current": {
+      "p": "sensor",
+      "device_class": "current",
+      "unit_of_measurement": "A",
+      "unique_id": "map0xdead001battery_current",
+      "state_topic": "microart/map0xdead001battery_current/state",
+      "name": "Battery Current"
+    },
+    "load_power": {
+      "p": "sensor",
+      "device_class": "power",
+      "unit_of_measurement": "W",
+      "unique_id": "map0xdead001load_power",
+      "state_topic": "microart/map0xdead001load_power/state",
+      "name": "Load Power"
+    },
+    "net_power": {
+      "p": "sensor",
+      "device_class": "power",
+      "unit_of_measurement": "W",
+      "unique_id": "map0xdead001net_power",
+      "state_topic": "microart/map0xdead001net_power/state",
+      "name": "Net Power"
+    },
+    "net_voltage": {
+      "p": "sensor",
+      "device_class": "voltage",
+      "unit_of_measurement": "V",
+      "unique_id": "map0xdead001net_voltage",
+      "state_topic": "microart/map0xdead001net_voltage/state",
+      "name": "Net Voltage"
+    },
+    "output_voltage": {
+      "p": "sensor",
+      "device_class": "voltage",
+      "unit_of_measurement": "V",
+      "unique_id": "map0xdead001output_voltage",
+      "state_topic": "microart/map0xdead001output_voltage/state",
+      "name": "Output Voltage"
+    },
+    "battery_temperature": {
+      "p": "sensor",
+      "device_class": "temperature",
+      "unit_of_measurement": "\u00b0C",
+      "unique_id": "map0xdead001battery_temperature",
+      "state_topic": "microart/map0xdead001battery_temperature/state",
+      "name": "Battery Temperature"
+    },
+    "tor_temperature": {
+      "p": "sensor",
+      "device_class": "temperature",
+      "unit_of_measurement": "\u00b0C",
+      "unique_id": "map0xdead001tor_temperature",
+      "state_topic": "microart/map0xdead001tor_temperature/state",
+      "name": "Tor Temperature"
+    },
+    "transistor_temperature": {
+      "p": "sensor",
+      "device_class": "temperature",
+      "unit_of_measurement": "\u00b0C",
+      "unique_id": "map0xdead001transistor_temperature",
+      "state_topic": "microart/map0xdead001transistor_temperature/state",
+      "name": "Transistor Temperature"
+    },
+    "net_energy": {
+      "p": "sensor",
+      "device_class": "energy",
+      "unit_of_measurement": "kWh",
+      "unique_id": "map0xdead001net_energy",
+      "state_topic": "microart/map0xdead001net_energy/state",
+      "name": "Net Energy"
+    },
+    "battery_energy": {
+      "p": "sensor",
+      "device_class": "energy",
+      "unit_of_measurement": "kWh",
+      "unique_id": "map0xdead001battery_energy",
+      "state_topic": "microart/map0xdead001battery_energy/state",
+      "name": "Battery Energy"
+    },
+    "charge_energy": {
+      "p": "sensor",
+      "device_class": "energy",
+      "unit_of_measurement": "kWh",
+      "unique_id": "map0xdead001charge_energy",
+      "state_topic": "microart/map0xdead001charge_energy/state",
+      "name": "Charge Energy"
+    },
+    "system_mode": {
+      "p": "sensor",
+      "device_class": "enum",
+      "options": ["Off", "Off+Net", "On", "On+Net", "Charging+Net", "Uknown"],
+      "unique_id": "map0xdead001system_mode",
+      "state_topic": "microart/map0xdead001system_mode/state",
+      "name": "System Mode"
+    },
+    "charge_needed": {
+      "p": "binary_sensor",
+      "unique_id": "map0xdead001charge_needed",
+      "state_topic": "microart/map0xdead001charge_needed/state",
+      "name": "Charge Needed"
+    },
+    "charge_mode": {
+      "p": "sensor",
+      "device_class": "enum",
+      "options": ["Ilow", "Umax", "End", "Bulk", "NotCh"],
+      "unique_id": "map0xdead001charge_mode",
+      "state_topic": "microart/map0xdead001charge_mode/state",
+      "name": "Charge mode"
+    },
+    "battery_state": {
+      "p": "sensor",
+      "device_class": "enum",
+      "options": ["Low", "Min", "Med", "Norm", "Max", "Hi"],
+      "unique_id": "map0xdead001battery_state",
+      "state_topic": "microart/map0xdead001battery_state/state",
+      "name": "Battery voltage state"
+    },
+    "warnings": {
+      "p": "sensor",
+      "unique_id": "map0xdead001warnings",
+      "state_topic": "microart/map0xdead001warnings/state",
+      "name": "System Warnings"
+    },
+    "errors": {
+      "p": "sensor",
+      "unique_id": "map0xdead001errors",
+      "state_topic": "microart/map0xdead001errorss/state",
+      "name": "System Errors"
+    }
+  },
+  "state_topic": "microart/map0xdead001/state"
+}
